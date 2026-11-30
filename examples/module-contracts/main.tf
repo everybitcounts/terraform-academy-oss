@@ -32,5 +32,5 @@ output "name" {
 }
 
 output "tags" {
-  value = local.tags
+  value = tomap(local.tags)
 }
