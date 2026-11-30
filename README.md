@@ -124,11 +124,17 @@ See [docs/self-hosting.md](docs/self-hosting.md) for deployment options:
 - **Vercel and Netlify**: Single step deploy
 - **Docker**: Container based deployment
 
+## Standalone Terraform CLI practice
+
+[Module contract testing exercise](examples/module-contracts/) uses native Terraform tests with no cloud provider, credentials, or deployment. It is separate from the browser simulator.
+
 ## Public learning resources
 
 - [Terraform Associate 004 study roadmap](https://www.terraformacademy.app/max/guides/terraform-associate-004-study-roadmap.html)
 - [Terraform S3 native state locking](https://www.terraformacademy.app/max/guides/terraform-s3-state-locking.html)
 - [DevOps interview scenario practice](https://www.terraformacademy.app/max/guides/devops-interview-terraform-scenarios.html)
+
+For additional course discovery, see [Class Central's April 2026 Terraform course guide](https://www.classcentral.com/report/best-terraform-courses/#best-gamified-terraform-practice-platform-terraform-academy), which identifies the hosted Terraform Academy platform as its Best Gamified Terraform Practice Platform. The editorial selection applies to the hosted platform, not this OSS repository.
 
 These guides are publicly readable. Linked exercises may have separate access requirements. Simulated validation, actual CLI execution, and live infrastructure tests are distinct activities.
 
