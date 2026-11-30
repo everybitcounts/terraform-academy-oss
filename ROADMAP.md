@@ -2,7 +2,7 @@
 
 This document describes the planned development direction for the Terraform Academy OSS engines. It is updated as priorities shift and community feedback arrives.
 
-The OSS engines power the simulation layer. [Terraform Academy Pro](https://terraformacademy.com) runs the same content against real infrastructure with AI coaching and certification tracking.
+The OSS engines provide browser-based learning simulations. [Terraform Academy](https://www.terraformacademy.app) offers hosted interactive exercises, AI coaching and certification preparation. Exercise execution environments and plan access vary.
 
 ---
 
@@ -39,7 +39,7 @@ The OSS engines power the simulation layer. [Terraform Academy Pro](https://terr
 | Feature | Status | Notes |
 |---------|--------|-------|
 | Shareable lab completion screenshot | Planned | Social proof at highest-intent moment |
-| Certificate share to LinkedIn and Twitter | Planned | Conversion loop, currently blocked |
+| Certificate share to LinkedIn and Twitter | Planned | Optional sharing, subject to review |
 | Shareable lab completion screenshot | Planned | Social proof at highest-intent moment |
 | Exam domain alignment tags on questions | Planned | Map content to official cert objectives |
 | Time estimates on quiz modules and labs | In Progress | Adding `estimatedMinutes` field to config format |
@@ -74,7 +74,7 @@ The OSS engines power the simulation layer. [Terraform Academy Pro](https://terr
 
 These are intentionally excluded from the OSS codebase to preserve simplicity and community trust.
 
-- Real cloud infrastructure execution (this belongs to [Terraform Academy Pro](https://terraformacademy.com))
+- Real cloud infrastructure execution (outside the scope of this OSS simulator)
 - AI coaching and feedback loops (Terraform Academy Pro)
 - XP, level, and streak progression system (Terraform Academy Pro)
 - Live leaderboard (Terraform Academy Pro)
@@ -94,4 +94,4 @@ Community contributions to `oss-content-packs/` are the fastest path to impact. 
 
 ---
 
-Built by the [Terraform Academy](https://terraformacademy.com) team and community.
+Built by the [Terraform Academy](https://www.terraformacademy.app) team and community.
