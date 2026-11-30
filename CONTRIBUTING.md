@@ -1,6 +1,6 @@
 # Contributing to Terraform Academy OSS
 
-Thank you for contributing. This project is maintained by the [Terraform Academy](https://terraformacademy.com) team and the community. Every merged contribution is credited publicly in the README.
+Thank you for contributing. This project is maintained by the [Terraform Academy](https://www.terraformacademy.app) team and the community. Every merged contribution is credited publicly in the README.
 
 ---
 
@@ -33,7 +33,7 @@ Use the [Feature Request template](../../issues/new?template=feature_request.md)
 
 ### Contributing Content Packs
 
-Content contributions to `oss-content-packs/` are the highest-impact way to help. They improve organic discovery, help learners studying for certifications, and directly grow the community.
+Content contributions to `oss-content-packs/` should help learners understand infrastructure concepts. Submit original explanations and exercises, cite public vendor objectives, and do not include recalled exam questions or confidential material. Label simulation results separately from executed CLI or infrastructure tests.
 
 Use the [Content Contribution template](../../issues/new?template=content_contribution.md) before submitting a PR. All content contributions must include:
 - `estimatedMinutes` per module or lab

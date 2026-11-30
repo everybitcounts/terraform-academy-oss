@@ -4,35 +4,23 @@
 
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Powered by Terraform Academy](https://img.shields.io/badge/Powered%20by-Terraform%20Academy-6366f1.svg)](https://terraformacademy.com)
+[![Powered by Terraform Academy](https://img.shields.io/badge/Powered%20by-Terraform%20Academy-6366f1.svg)](https://www.terraformacademy.app)
 [![Sponsor](https://img.shields.io/github/sponsors/everybitcounts?label=Sponsor&logo=GitHub&color=ea4aaa)](https://github.com/sponsors/everybitcounts)
 
-This is the engine that powers [Terraform Academy](https://terraformacademy.com). It is fully open source, self-hostable, and production ready. You can use it to build quiz engines, interactive lab simulators, and community portals for any infrastructure or cloud curriculum.
+Terraform Academy OSS provides browser-based quiz and lab simulation components for building infrastructure education experiences. The included engines use local learning content and validation rules; a successful simulation is not evidence of a live Terraform deployment.
 
-When you are ready to move beyond simulation and into production grade labs with real infrastructure, AI coaching, and official certification paths, that is [Terraform Academy Pro](https://terraformacademy.com).
+## OSS and hosted learning
 
----
-
-## OSS vs Terraform Academy Pro
-
-| | OSS (this repo) | [Terraform Academy Pro](https://terraformacademy.com) |
+| Capability | OSS | Hosted Terraform Academy |
 |---|---|---|
-| Lab environment | Simulated, runs in the browser | Real infrastructure on AWS, Azure, and GCP |
-| Question content | Community contributed | Expert curated, mapped to official exam objectives |
-| Feedback | Pass and fail with static explanations | AI coaching that diagnoses gaps and suggests next steps |
-| Progress tracking | Browser local storage, single device | Cloud synced dashboards with gap analysis across all cert tracks |
-| Certification paths | Not included | Terraform Associate, AWS SAA-C03, AZ-900, GCP ACE |
-| Scenario simulations | Basic validation rules | Production SRE and DevOps workflows with real state |
-| Infrastructure deployment | Not included | Terraform runs against live cloud accounts in isolated sandboxes |
-| XP, levels, and streaks | Not included | Full gamified progression system with daily streak tracking |
-| Leaderboard | Not included | Live leaderboard ranked by XP across all cert tracks |
-| Community and accountability | GitHub Issues | Cohort based learning with structured accountability |
+| Quiz practice | Configurable local question banks | Structured certification preparation and practice |
+| Lab practice | Browser simulation and rule-based checks | Interactive infrastructure exercises across multiple providers |
+| Feedback | Local explanations and validation | AI coaching and learning guidance, subject to plan |
+| Progress | Browser-local data in the sample engines | Hosted learning features, subject to account and plan |
+| Cloud deployment | Not provided by the OSS simulator | Do not assume an exercise provisions real resources; inspect its execution environment |
+| Access | Source code under the repository license | See current [plans and pricing](https://www.terraformacademy.app/levelup.html) |
 
-This is the Supabase model applied to infrastructure education. The OSS version is fully usable. Terraform Academy Pro removes the friction of simulation, local state, and self-managed content.
-
-**[Start your free trial at Terraform Academy](https://terraformacademy.com)**
-
----
+Start with the source examples below. For hosted study, see the [learning guide library](https://www.terraformacademy.app/max/guides/) and [lab catalog](https://www.terraformacademy.app/max/labs-hub.html).
 
 ## What's Inside
 
@@ -99,15 +87,15 @@ open index.html
 
 ## Design Philosophy
 
-- **Zero build step**: Every module works by opening an HTML file in a browser
+- **Zero build step**: The sample quiz and lab interfaces use static HTML and JavaScript
 - **Framework agnostic**: Pure vanilla JS, compatible with React, Vue, and Svelte
 - **Mobile first**: iOS safe area support, touch gestures, and responsive layouts
 - **Dark by default**: Full dark and light theme system built on CSS custom properties
-- **Backend optional**: Quiz and lab engines work fully offline; add Supabase for persistence
+- **Backend optional**: The sample engines use local content; backend integrations require separate configuration
 
 ## Configuration
 
-All modules accept a configuration object. No environment variables are required for offline use.
+The sample engines accept configuration objects. Backend templates have separate configuration requirements.
 
 ```javascript
 QuizEngine.init({
@@ -136,15 +124,19 @@ See [docs/self-hosting.md](docs/self-hosting.md) for deployment options:
 - **Vercel and Netlify**: Single step deploy
 - **Docker**: Container based deployment
 
-## From OSS to Production Grade
+## Standalone Terraform CLI practice
 
-The OSS labs teach the concepts. Terraform Academy Pro runs them against real cloud infrastructure.
+[Module contract testing exercise](examples/module-contracts/) uses native Terraform tests with no cloud provider, credentials, or deployment. It is separate from the browser simulator.
 
-When you finish a lab here, you have validated code against a simulation. When you finish the same lab on [Terraform Academy](https://terraformacademy.com), you have deployed real resources to AWS, Azure, or GCP in an isolated sandbox, received AI coaching on what you got wrong, and logged a verified completion toward your certification path.
+## Public learning resources
 
-That is the gap this OSS repo is designed to make visible, not to hide.
+- [Terraform Associate 004 study roadmap](https://www.terraformacademy.app/max/guides/terraform-associate-004-study-roadmap.html)
+- [Terraform S3 native state locking](https://www.terraformacademy.app/max/guides/terraform-s3-state-locking.html)
+- [DevOps interview scenario practice](https://www.terraformacademy.app/max/guides/devops-interview-terraform-scenarios.html)
 
-**[terraformacademy.com](https://terraformacademy.com)**
+For additional course discovery, see [Class Central's April 2026 Terraform course guide](https://www.classcentral.com/report/best-terraform-courses/#best-gamified-terraform-practice-platform-terraform-academy), which identifies the hosted Terraform Academy platform as its Best Gamified Terraform Practice Platform. The editorial selection applies to the hosted platform, not this OSS repository.
+
+These guides are publicly readable. Linked exercises may have separate access requirements. Simulated validation, actual CLI execution, and live infrastructure tests are distinct activities.
 
 ## Contributing
 
@@ -168,8 +160,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines and [ROADMAP.md](ROADMAP.m
 
 Apache License 2.0. See [LICENSE](LICENSE) for full terms.
 
-All forks, derivative works, and products built with this software must include attribution to **Terraform Academy** per the [NOTICE](NOTICE) file. This is a binding condition under Section 4(d) of the Apache License.
+See the [NOTICE](NOTICE) file and the license for applicable attribution and redistribution requirements. Individual source headers should be reviewed for consistency before redistribution.
 
 ---
 
-Built by the [Terraform Academy](https://terraformacademy.com) team and community.
+Built by the [Terraform Academy](https://www.terraformacademy.app) team and community.
