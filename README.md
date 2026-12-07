@@ -126,6 +126,8 @@ See [docs/self-hosting.md](docs/self-hosting.md) for deployment options:
 
 ## Standalone Terraform CLI practice
 
+[Terraform Break/Fix Labs](examples/break-fix/) are three short CLI incidents with intentionally broken starter configurations, independent checks, and walkthroughs. Run them locally without cloud credentials or provider downloads.
+
 [Module contract testing exercise](examples/module-contracts/) uses native Terraform tests with no cloud provider, credentials, or deployment. It is separate from the browser simulator.
 
 ## Public learning resources
